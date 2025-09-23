@@ -59,7 +59,7 @@ resources.
 2. jar file
    - Open the terminal
    - Navigate to the jar folder
-   - Run the command `java -jar csc413-tankgame-LeslieRaya.jar`
+   - Run the command `java -jar csc413-tankgame-leslieraya1.jar`
    - The game will start and you can play it.
    - If it didn't run then open IntelliJ IDEA 
    - go to jar folder 
