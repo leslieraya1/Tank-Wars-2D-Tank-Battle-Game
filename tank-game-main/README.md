@@ -41,7 +41,7 @@ resources.
 
 2. Clone the Repository
     - Provide the git command to clone your project
-    - Example: `git clone git@github.com:AnshajVats/tank-game.git`
+    - Example: `git clone git@github.com:AnshajVats/leslieraya1.git`
 
 3. Navigate to Project Directory
     - Instruct users to change to the project directory
